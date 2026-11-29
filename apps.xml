@@ -6885,4 +6885,20 @@ And many more!</description>
     <mobileCapable>true</mobileCapable>
     <win81compatible>false</win81compatible>
   </app>
+<app id="video-trimmer-uwp">
+    <name>Video Trimmer UWP</name>
+    <version>1.1.4.0</version>
+    <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/videotrimmeruwp_img.png</icon>
+    <publisher>ValtuilS</publisher>
+    <featured>false</featured>
+    <description></description>
+    <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/31434ValtuilS.VideoTrimmerUWP_1.1.4.0_neutral_~_h9jj94kvg4wqr.AppxBundle</package>
+    <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/videotrimmeruwp_scr1.png</screenshot1>
+    <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/videotrimmeruwp_scr2.png</screenshot2>
+    <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/videotrimmeruwp_scr3.png</screenshot3>
+    <category>Multimedia design</category>
+    <pcCapable>true</pcCapable>
+    <mobileCapable>true</mobileCapable>
+    <win81compatible>false</win81compatible>
+  </app>
 </data>
