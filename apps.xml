@@ -6901,4 +6901,34 @@ And many more!</description>
     <mobileCapable>true</mobileCapable>
     <win81compatible>false</win81compatible>
   </app>
+<app id="verizon-messages">
+    <name>Verizon Messages</name>
+    <version>2.0.2.0</version>
+    <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/verizonmessages_img.png</icon>
+    <publisher>Verizon Wireless</publisher>
+    <featured>false</featured>
+    <description>Verizon Messages syncs across multiple devices (smartphone, tablet, computer, and even smart watches) so you can keep the conversation going when you’re switching between devices. 
+NEW Group chats : 
+•	Create larger group chats with up to 250 people.  
+•	Send and receive photos/videos in seconds.  
+•	Personalize your chat experience with avatars, backgrounds and more. 
+•	Add/ Remove group members  
+•	Mute a conversation
+Now anyone can download and chat with Verizon Messages, even non Verizon customers (available on compatible devices).
+FEATURES AVAILABLE ON WINDOWS APP 
+•	Extended Coverage: Send and receive messages over Wi-Fi from your smartphone, compatible smart watch, iOS device, tablet, PC, MAC, and web browser. 
+•	Photo Editing and Collage: Personalize and transform your photos and collages into beautiful or funny pictures using filters, wacky stickers and much more
+•	Personalization: Customize backgrounds with your photos, built in themes, fonts, colors, signatures and even conversation tones. 
+•	Conversation: Sort your conversation by Messages, Photos & Videos, Audios, Contacts or Locations. 
+•	Emoji Sets: Loads of emojis including options to choose between classic and Emoji One. 
+•	Multi-Select: Select multiple conversations to Delete, Save, Mute or Mark as read. 
+Need Help? Visit our Support Pages at http://support.verizonwireless.com/clc/features/data_services/verizon-messages.html View the complete Terms & Conditions at: 
+http://support.verizonwireless.com/terms/products/verizon-messages.html</description>
+    <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/VerizonWireless.VerizonMessages_2.0.2.0_neutral_~_40sg4y5zd4vfj.AppxBundle</package>
+    <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/verizonmessages_scr1.png</screenshot1>
+    <category>Social</category>
+    <pcCapable>true</pcCapable>
+    <mobileCapable>true</mobileCapable>
+    <win81compatible>false</win81compatible>
+  </app>
 </data>
