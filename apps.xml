@@ -1,5 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
-<apps>
 <?xml version="1.0" encoding="UTF-8"?>
 <data>
   <quotes>
@@ -6969,5 +6967,4 @@ http://support.verizonwireless.com/terms/products/verizon-messages.html</descrip
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
-</apps>
 </data>
