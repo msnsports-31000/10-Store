@@ -6933,5 +6933,41 @@ http://support.verizonwireless.com/terms/products/verizon-messages.html</descrip
     <mobileCapable>true</mobileCapable>
     <win81compatible>false</win81compatible>
   </app>
+<app id="class-tools">
+  <name>Class Tools</name>
+  <version>1.1.1.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_img.png</icon>
+  <publisher>Phuong Thao Tran</publisher>
+  <featured>false</featured>
+  <description>Class Tools is an app made specifically for teachers and trainers. It has two main functions are Random and Timer.  Educators can use the Random function to randomly call on a student to answer a question by one of two ways: Pick Number from student ID list or Pick Name from student name list. This app can also be used to make an order list of group or people who gonna give a presentation or recitation.  The second function is Timer included Stopwatch and Countdown.  This type of app is not new but it integrate two of the most popular tools that educators always use in class.  We hope you enjoy using this app for your classroom as much as we enjoyed developing this for you.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/17008PhuongThaoTran.ClassTools_1.1.1.0_neutral_~_8g4mntm8j722w.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr5.png</screenshot5>
+  <screenshot6>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr6.png</screenshot6>
+  <screenshot7>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr7.png</screenshot7>
+  <screenshot8>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr8.png</screenshot8>
+  <screenshot9>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr9.png</screenshot9>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="icontools">
+  <name>iconTools</name>
+  <version>2015.12.31.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_img.png</icon>
+  <publisher>laoqi app</publisher>
+  <featured>false</featured>
+  <description>Do you feel tired to prepare a lot of icons for publishing Windows 10 app? Now, this app can help you to generate those icons, from 24x24 to 600x600. Support Image: png, jpg, svg. Enjoy!!!</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/65000minihappy.iconTools_2015.12.31.0_neutral__eh7w6wxgspp0r.Appx</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr1.png</screenshot1>
+  <category>Developer tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </apps>
 </data>
