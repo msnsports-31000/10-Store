@@ -6957,4 +6957,27 @@ http://support.verizonwireless.com/terms/products/verizon-messages.html</descrip
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
+<app id="icontools">
+  <name>iconTools</name>
+  <version>2015.12.31.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_img.png</icon>
+  <publisher>laoqi app</publisher>
+  <featured>false</featured>
+  <description>Do you feel tired to prepare a lot of icons for publishing Windows 10 app? Now, this app can help you to generate those icons, from 24x24 to 600x600. Support Image: png, jpg, svg. Enjoy!!!</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/65000minihappy.iconTools_2015.12.31.0_neutral__eh7w6wxgspp0r.Appx</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr5.png</screenshot5>
+  <screenshot6>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr6.png</screenshot6>
+  <screenshot7>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr7.png</screenshot7>
+  <screenshot8>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr8.png</screenshot8>
+  <screenshot9>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr9.png</screenshot9>
+  <screenshot10>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr10.png</screenshot10>
+  <category title="Utilities &amp; tools" />
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </apps>
