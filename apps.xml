@@ -6967,4 +6967,18 @@ http://support.verizonwireless.com/terms/products/verizon-messages.html</descrip
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
+<app id="hamtools">
+  <name>HamTools</name>
+  <version>0.1.1.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/hamtools_img.png</icon>
+  <publisher>Taylor Southwick</publisher>
+  <featured>false</featured>
+  <description>A tool to find Ham radio repeaters</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/24433TaylorWS.HamTools_0.1.1.0_neutral_~_b6qm2sj83hmdm.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/hamtools_scr1.png</screenshot1>
+  <category>Books &amp; reference</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
