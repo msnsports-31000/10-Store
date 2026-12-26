@@ -6998,4 +6998,20 @@ http://support.verizonwireless.com/terms/products/verizon-messages.html</descrip
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
+<app id="aes-encryption-tools">
+  <name>AES Encryption Tools</name>
+  <version>1.5.1.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/aesencryptiontools_img.png</icon>
+  <publisher>lingguang</publisher>
+  <featured>false</featured>
+  <description>Used primarily for encrypting files. Encrypted using AES.
+Files cannot be viewed properly after encryption. You cannot view it until you decrypt it with the same key. Can be used to save important files.
+Supports random generation of encryption keys. Multiple files can be encrypted at the same time.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/61954lingguang.AESEncryptionTools_1.5.1.0_neutral_~_5b5h4n7n89bzm.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/aesencryptiontools_scr1.png</screenshot1>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
