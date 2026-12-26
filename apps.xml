@@ -6981,4 +6981,21 @@ http://support.verizonwireless.com/terms/products/verizon-messages.html</descrip
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
+<app id="eve-tools-2015">
+  <name>Eve Tools 2015</name>
+  <version>1.1.0.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_img.png</icon>
+  <publisher>Blackdog Websites</publisher>
+  <featured>false</featured>
+  <description>This application is designed to make spreadsheets visual and reduce or eliminate the need to open 20 browsers to get information on things going on in Eve Online. List of current and growing features include refining calculators, manufacturing calculators, quick snapshot of hot spots in the universe, wormhole information, and more to come.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/BlackdogWebsites.EveTools2015_1.1.0.0_neutral_~_v96tq3y0w1hm4.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr4.png</screenshot4>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
