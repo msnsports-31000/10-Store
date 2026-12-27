@@ -7072,4 +7072,20 @@ Supports random generation of encryption keys. Multiple files can be encrypted a
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
+<app id="serene-sounds">
+  <name>Serene Sounds</name>
+  <version>2015.906.209.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_img.png</icon>
+  <publisher>Cleveland Software</publisher>
+  <featured>false</featured>
+  <description>Simply select a peaceful natural sound to relax and unwind. Set the sleep mode at bedtime and drift off to sleep knowing, the app will turn off the sound when the sleep time has expired. The beautiful backgrounds give you a visual of where the sounds may have originated and sets the mood for a serene evening.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/48337ClevelandSoftware.SereneSounds_2015.906.209.0_neutral_~_791tbzxwjsx86.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_scr3.png</screenshot3>
+  <category>Health &amp; fitness</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>false</mobileCapable>
+  <win81compatible>true</win81compatible>
+</app>
 </data>
