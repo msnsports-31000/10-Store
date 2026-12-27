@@ -7057,4 +7057,19 @@ Supports random generation of encryption keys. Multiple files can be encrypted a
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
+<app id="scout-tracker">
+  <name>Scout Tracker</name>
+  <version>1.1.6.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/scouttracker_img.png</icon>
+  <publisher>Cleveland Software</publisher>
+  <featured>false</featured>
+  <description>Keep track of a single Scout or the entire Troop. Track Ranks, Merit Badges, Service Hours, Miles hiked and nights camped. Email link and phone number links for the Scout&apos;s contact person.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/48337ClevelandSoftware.46018B02E2293_1.1.6.0_neutral_~_791tbzxwjsx86.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/scouttracker_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/scouttracker_scr2.png</screenshot2>
+  <category>Lifestyle</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
