@@ -7126,7 +7126,7 @@ Supports random generation of encryption keys. Multiple files can be encrypted a
   <name>EvePrice</name>
   <version>1.1.4.0</version>
   <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_img.png</icon>
-  <publisher>sLyDeFr</publisher>
+  <publisher>Anthony Ryck</publisher>
   <featured>false</featured>
   <description>Looking for a price for Eve Online item? No problem. Search either by the system or by region. Any feedbacks please write on comments or by email.</description>
   <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/33419sLyDeFr.EvePrice_1.1.4.0_neutral_~_k5jw4aaz2j87a.AppxBundle</package>
