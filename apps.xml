@@ -7088,4 +7088,16 @@ Supports random generation of encryption keys. Multiple files can be encrypted a
   <mobileCapable>false</mobileCapable>
   <win81compatible>true</win81compatible>
 </app>
+<app id="">
+  <name></name>
+  <version></version>
+  <publisher></publisher>
+  <featured>false</featured>
+  <description></description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/package.appx</package>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
