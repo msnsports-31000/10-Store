@@ -7122,4 +7122,20 @@ Supports random generation of encryption keys. Multiple files can be encrypted a
   <mobileCapable>false</mobileCapable>
   <win81compatible>true</win81compatible>
 </app>f
+<app id="eveprice">
+  <name>EvePrice</name>
+  <version>1.1.4.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_img.png</icon>
+  <publisher>sLyDeFr</publisher>
+  <featured>false</featured>
+  <description>Looking for a price for Eve Online item? No problem. Search either by the system or by region. Any feedbacks please write on comments or by email.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/33419sLyDeFr.Twitch10_1.4.6.0_neutral_~_k5jw4aaz2j87a.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_scr3.png</screenshot3>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
