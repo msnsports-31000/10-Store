@@ -7138,4 +7138,28 @@ Supports random generation of encryption keys. Multiple files can be encrypted a
   <mobileCapable>true</mobileCapable>
   <win81compatible>false</win81compatible>
 </app>
+<app id="twitch10">
+  <name>Twitch10</name>
+  <version>1.4.6.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_img.png</icon>
+  <publisher>Anthony Ryck</publisher>
+  <featured>false</featured>
+  <description>Twitch-10 is an unofficial application of the famous website Twitch.tv.
+It tracks the lives of your favorite broadcasters and to discuss with them and to see their old videos (VOD).
+NEW Feature ! 
+Multi Stream : Allows to watch up to 4 videos at the same time, the Live or VOD.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/33419sLyDeFr.Twitch10_1.4.6.0_neutral_~_k5jw4aaz2j87a.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr5.png</screenshot5>
+  <screenshot6>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr6.png</screenshot6>
+  <screenshot7>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr7.png</screenshot7>
+  <screenshot8>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/twitch10_scr8.png</screenshot8>
+  <category>Entertainment</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
