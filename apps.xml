@@ -3829,6 +3829,40 @@ Psst! It's not Tiny Bop, or Tiny Bob, or Tiny Pop. It's Tinybop.</description>
     <mobileCapable>false</mobileCapable>
     <win81compatible>false</win81compatible>
   </app>
+  <app id="windows-8-cheat-keys">
+  <name>Windows 8 Cheat Keys</name>
+  <version>1.3.3.22</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_img.png</icon>
+  <publisher>Digitalmason.net</publisher>
+  <featured>false</featured>
+  <description>Windows 8 Cheat Keys helps to teach the keys and other tips that allow users to get around quickly in Windows 8. Find shortcuts for the familiar features as well as many, many new and handy ones.
+
+Windows 8 Cheat Keys will introduce you to keys and tips at only a few per day through toast notifications and live tile updates for maximum retention and understanding or you can now browse all available tips at once. Windows 8 Cheat Keys supports Windows 8 Search, Share, Notifications, and has an updating live tile.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/31710Digitalmason.net.Windows8CheatKeys_1.3.3.22_neutral__qxs9v8xwp3xem.Appx</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr5.png</screenshot5>
+  <category>Productivity</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>false</mobileCapable>
+  <win81compatible>true</win81compatible>
+</app>
+    <app id="windows-10-cheat-keys">
+    <name>Windows 10 Cheat Keys</name>
+    <version>1.4.1.0</version>
+    <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows10cheatkeys_img.png</icon>
+    <publisher>Digitalmason.net</publisher>
+    <featured>false</featured>
+    <description>Windows 10 Cheat Keys has keys and tips that make getting around in Windows 10 easier. Find shortcuts for the familiar features as well as many, many new and handy ones.</description>
+    <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/31710Digitalmason.net.Windows10CheatKeys_1.4.1.0_neutral_~_qxs9v8xwp3xem.AppxBundle</package>
+    <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows10cheatkeys_scr1.png</screenshot1>
+    <category>Productivity</category>
+    <pcCapable>true</pcCapable>
+    <mobileCapable>false</mobileCapable>
+    <win81compatible>false</win81compatible>
+  </app>
     <app id="rayman-fiesta-run-windows-10-edition">
     <name>Rayman Fiesta Run Windows 10 Edition</name>
     <version>1.0.23.0</version>
@@ -7087,25 +7121,5 @@ Supports random generation of encryption keys. Multiple files can be encrypted a
   <pcCapable>true</pcCapable>
   <mobileCapable>false</mobileCapable>
   <win81compatible>true</win81compatible>
-</app>
-<app id="windows-8-cheat-keys">
-  <name>Windows 8 Cheat Keys</name>
-  <version>1.3.3.22</version>
-  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_img.png</icon>
-  <publisher>Digitalmason.net</publisher>
-  <featured>false</featured>
-  <description>Windows 8 Cheat Keys helps to teach the keys and other tips that allow users to get around quickly in Windows 8. Find shortcuts for the familiar features as well as many, many new and handy ones.
-
-Windows 8 Cheat Keys will introduce you to keys and tips at only a few per day through toast notifications and live tile updates for maximum retention and understanding or you can now browse all available tips at once. Windows 8 Cheat Keys supports Windows 8 Search, Share, Notifications, and has an updating live tile.</description>
-  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/31710Digitalmason.net.Windows8CheatKeys_1.3.3.22_neutral__qxs9v8xwp3xem.Appx</package>
-  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr1.png</screenshot1>
-  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr2.png</screenshot2>
-  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr3.png</screenshot3>
-  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr4.png</screenshot4>
-  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr5.png</screenshot5>
-  <category>Productivity</category>
-  <pcCapable>true</pcCapable>
-  <mobileCapable>false</mobileCapable>
-  <win81compatible>true</win81compatible>
-</app>
+</app>f
 </data>
