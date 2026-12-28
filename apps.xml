@@ -3829,6 +3829,40 @@ Psst! It's not Tiny Bop, or Tiny Bob, or Tiny Pop. It's Tinybop.</description>
     <mobileCapable>false</mobileCapable>
     <win81compatible>false</win81compatible>
   </app>
+  <app id="windows-8-cheat-keys">
+  <name>Windows 8 Cheat Keys</name>
+  <version>1.3.3.22</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_img.png</icon>
+  <publisher>Digitalmason.net</publisher>
+  <featured>false</featured>
+  <description>Windows 8 Cheat Keys helps to teach the keys and other tips that allow users to get around quickly in Windows 8. Find shortcuts for the familiar features as well as many, many new and handy ones.
+
+Windows 8 Cheat Keys will introduce you to keys and tips at only a few per day through toast notifications and live tile updates for maximum retention and understanding or you can now browse all available tips at once. Windows 8 Cheat Keys supports Windows 8 Search, Share, Notifications, and has an updating live tile.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/31710Digitalmason.net.Windows8CheatKeys_1.3.3.22_neutral__qxs9v8xwp3xem.Appx</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows8cheatkeys_scr5.png</screenshot5>
+  <category>Productivity</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>false</mobileCapable>
+  <win81compatible>true</win81compatible>
+</app>
+    <app id="windows-10-cheat-keys">
+    <name>Windows 10 Cheat Keys</name>
+    <version>1.4.1.0</version>
+    <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows10cheatkeys_img.png</icon>
+    <publisher>Digitalmason.net</publisher>
+    <featured>false</featured>
+    <description>Windows 10 Cheat Keys has keys and tips that make getting around in Windows 10 easier. Find shortcuts for the familiar features as well as many, many new and handy ones.</description>
+    <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/31710Digitalmason.net.Windows10CheatKeys_1.4.1.0_neutral_~_qxs9v8xwp3xem.AppxBundle</package>
+    <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/windows10cheatkeys_scr1.png</screenshot1>
+    <category>Productivity</category>
+    <pcCapable>true</pcCapable>
+    <mobileCapable>false</mobileCapable>
+    <win81compatible>false</win81compatible>
+  </app>
     <app id="rayman-fiesta-run-windows-10-edition">
     <name>Rayman Fiesta Run Windows 10 Edition</name>
     <version>1.0.23.0</version>
@@ -6931,4 +6965,177 @@ http://support.verizonwireless.com/terms/products/verizon-messages.html</descrip
     <mobileCapable>true</mobileCapable>
     <win81compatible>false</win81compatible>
   </app>
+<app id="class-tools">
+  <name>Class Tools</name>
+  <version>1.1.1.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_img.png</icon>
+  <publisher>Phuong Thao Tran</publisher>
+  <featured>false</featured>
+  <description>Class Tools is an app made specifically for teachers and trainers. It has two main functions are Random and Timer.  Educators can use the Random function to randomly call on a student to answer a question by one of two ways: Pick Number from student ID list or Pick Name from student name list. This app can also be used to make an order list of group or people who gonna give a presentation or recitation.  The second function is Timer included Stopwatch and Countdown.  This type of app is not new but it integrate two of the most popular tools that educators always use in class.  We hope you enjoy using this app for your classroom as much as we enjoyed developing this for you.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/17008PhuongThaoTran.ClassTools_1.1.1.0_neutral_~_8g4mntm8j722w.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr5.png</screenshot5>
+  <screenshot6>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr6.png</screenshot6>
+  <screenshot7>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr7.png</screenshot7>
+  <screenshot8>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr8.png</screenshot8>
+  <screenshot9>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/classtools_scr9.png</screenshot9>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="icontools">
+  <name>iconTools</name>
+  <version>2015.12.31.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_img.png</icon>
+  <publisher>laoqi app</publisher>
+  <featured>false</featured>
+  <description>Do you feel tired to prepare a lot of icons for publishing Windows 10 app? Now, this app can help you to generate those icons, from 24x24 to 600x600. Support Image: png, jpg, svg. Enjoy!!!</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/65000minihappy.iconTools_2015.12.31.0_neutral__eh7w6wxgspp0r.Appx</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/icontools_scr1.png</screenshot1>
+  <category>Developer tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="hamtools">
+  <name>HamTools</name>
+  <version>0.1.1.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/hamtools_img.png</icon>
+  <publisher>Taylor Southwick</publisher>
+  <featured>false</featured>
+  <description>A tool to find Ham radio repeaters</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/24433TaylorWS.HamTools_0.1.1.0_neutral_~_b6qm2sj83hmdm.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/hamtools_scr1.png</screenshot1>
+  <category>Books &amp; reference</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="eve-tools-2015">
+  <name>Eve Tools 2015</name>
+  <version>1.1.0.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_img.png</icon>
+  <publisher>Blackdog Websites</publisher>
+  <featured>false</featured>
+  <description>This application is designed to make spreadsheets visual and reduce or eliminate the need to open 20 browsers to get information on things going on in Eve Online. List of current and growing features include refining calculators, manufacturing calculators, quick snapshot of hot spots in the universe, wormhole information, and more to come.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/BlackdogWebsites.EveTools2015_1.1.0.0_neutral_~_v96tq3y0w1hm4.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/evetools2015_scr4.png</screenshot4>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="aes-encryption-tools">
+  <name>AES Encryption Tools</name>
+  <version>1.5.1.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/aesencryptiontools_img.png</icon>
+  <publisher>lingguang</publisher>
+  <featured>false</featured>
+  <description>Used primarily for encrypting files. Encrypted using AES.
+Files cannot be viewed properly after encryption. You cannot view it until you decrypt it with the same key. Can be used to save important files.
+Supports random generation of encryption keys. Multiple files can be encrypted at the same time.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/61954lingguang.AESEncryptionTools_1.5.1.0_neutral_~_5b5h4n7n89bzm.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/aesencryptiontools_scr1.png</screenshot1>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="slovenian-english">
+  <name>Slovenian - English</name>
+  <version>1.1.0.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_img.png</icon>
+  <publisher>eflasoft</publisher>
+  <featured>false</featured>
+  <description>Save time and money while learning the language with this application. This application is an offline English ↔ Slovenian dictionary and translator. This is a very fast dictionary app.
+
+•English → Slovenian 77,000 words and phrases.
+•Slovenian → English 63,000 words and phrases.
+•English irregular verbs.
+•Test
+•English ↔ Slovenian translator (online). You can translate text and listen.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/2815eflasoft.OfflineSlvEng_1.1.0.0_neutral_~_cpk348ddwdtf4.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr5.png</screenshot5>
+  <screenshot6>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr6.png</screenshot6>
+  <screenshot7>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr7.png</screenshot7>
+  <screenshot8>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr8.png</screenshot8>
+  <screenshot9>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/slovenianenglish_scr9.png</screenshot9>
+  <category>Education</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="dutch-oven-delight">
+  <name>Dutch Oven Delight</name>
+  <version>1.1.3.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/dutchovendelight_img.png</icon>
+  <publisher>Cleveland Software</publisher>
+  <featured>false</featured>
+  <description>Dutch oven recipe database app. Store and edit your dutch oven recipes in a simple to use interface. This app has about 20 recipes that you can load immediately or just start adding your favorites. Allows changing the sample recipes as well.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/48337ClevelandSoftware.DutchOvenDelight_1.1.3.0_neutral_~_791tbzxwjsx86.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/dutchovendelight_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/dutchovendelight_scr2.png</screenshot2>
+  <category>Lifestyle</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="scout-tracker">
+  <name>Scout Tracker</name>
+  <version>1.1.6.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/scouttracker_img.png</icon>
+  <publisher>Cleveland Software</publisher>
+  <featured>false</featured>
+  <description>Keep track of a single Scout or the entire Troop. Track Ranks, Merit Badges, Service Hours, Miles hiked and nights camped. Email link and phone number links for the Scout&apos;s contact person.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/48337ClevelandSoftware.46018B02E2293_1.1.6.0_neutral_~_791tbzxwjsx86.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/scouttracker_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/scouttracker_scr2.png</screenshot2>
+  <category>Lifestyle</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
+<app id="serene-sounds">
+  <name>Serene Sounds</name>
+  <version>2015.906.209.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_img.png</icon>
+  <publisher>Cleveland Software</publisher>
+  <featured>false</featured>
+  <description>Simply select a peaceful natural sound to relax and unwind. Set the sleep mode at bedtime and drift off to sleep knowing, the app will turn off the sound when the sleep time has expired. The beautiful backgrounds give you a visual of where the sounds may have originated and sets the mood for a serene evening.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/48337ClevelandSoftware.SereneSounds_2015.906.209.0_neutral_~_791tbzxwjsx86.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/serenesounds_scr3.png</screenshot3>
+  <category>Health &amp; fitness</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>false</mobileCapable>
+  <win81compatible>true</win81compatible>
+</app>f
+<app id="eveprice">
+  <name>EvePrice</name>
+  <version>1.1.4.0</version>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_img.png</icon>
+  <publisher>sLyDeFr</publisher>
+  <featured>false</featured>
+  <description>Looking for a price for Eve Online item? No problem. Search either by the system or by region. Any feedbacks please write on comments or by email.</description>
+  <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/33419sLyDeFr.Twitch10_1.4.6.0_neutral_~_k5jw4aaz2j87a.AppxBundle</package>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/eveprice_scr3.png</screenshot3>
+  <category>Utilities &amp; tools</category>
+  <pcCapable>true</pcCapable>
+  <mobileCapable>true</mobileCapable>
+  <win81compatible>false</win81compatible>
+</app>
 </data>
