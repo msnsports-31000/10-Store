@@ -7165,7 +7165,7 @@ Multi Stream : Allows to watch up to 4 videos at the same time, the Live or VOD.
 <app id="fteam">
   <name>FTeam</name>
   <version>1.2.9.0</version>
-  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_img.png</icon>
+  <icon>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_img.png</icon>
   <publisher>Anthony Ryck</publisher>
   <featured>false</featured>
   <description>Retrouvez la &quot;Fail Team&quot; au complet : CaMaK, Cacaotv, Railz_le_vrai, Triplaxion et Narkath dans cette application. 
@@ -7175,13 +7175,13 @@ Possible de :
 - tchatter avec la Team pendant leur live
 - projeter le live ou les vidéos sur votre TV connecté, directement depuis l&apos;application (un Fail sur un 127cm n&apos;a pas de prix).</description>
   <package>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/33419sLyDeFr.FTeam_1.2.9.0_neutral_~_k5jw4aaz2j87a.AppxBundle</package>
-  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_scr1.png</screenshot1>
-  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_scr2.png</screenshot2>
-  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_scr3.png</screenshot3>
-  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_scr4.png</screenshot4>
-  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_scr5.png</screenshot5>
-  <screenshot6>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_scr6.png</screenshot6>
-  <screenshot7>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/prefix_scr7.png</screenshot7>
+  <screenshot1>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_scr1.png</screenshot1>
+  <screenshot2>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_scr2.png</screenshot2>
+  <screenshot3>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_scr3.png</screenshot3>
+  <screenshot4>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_scr4.png</screenshot4>
+  <screenshot5>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_scr5.png</screenshot5>
+  <screenshot6>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_scr6.png</screenshot6>
+  <screenshot7>https://raw.githubusercontent.com/msnsports-31000/10-Store/refs/heads/main/files2/fteam_scr7.png</screenshot7>
   <category>Entertainment</category>
   <pcCapable>true</pcCapable>
   <mobileCapable>false</mobileCapable>
